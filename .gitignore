@@ -1,0 +1,42 @@
+# ===== Build output =====
+build/
+build_*/
+cmake-build-*/
+out/
+bin/
+*.exe
+*.out
+*.app
+
+# ===== CMake =====
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# ===== Third-party (tải lại bằng lệnh trong README) =====
+lib_thirdty/raylib/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs / tạm =====
+*.log
+*.tmp
+tmp/
